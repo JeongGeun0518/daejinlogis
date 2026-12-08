@@ -36,13 +36,13 @@
 - 문의: 대표전화 033-735-2013, 매일 07:00~24:00.
 
 ## 페이지
-- 홈: https://daejinlogis.netlify.app/
-- 회사 소개·연혁: https://daejinlogis.netlify.app/about.html
-- 대표 인사: https://daejinlogis.netlify.app/greeting.html
-- 서비스: https://daejinlogis.netlify.app/services.html
-- 터미널 인력 아웃소싱: https://daejinlogis.netlify.app/outsourcing.html
-- 물류 인재파견: https://daejinlogis.netlify.app/dispatch.html
-- 운영 현황: https://daejinlogis.netlify.app/terminals.html
-- 이용 안내: https://daejinlogis.netlify.app/guide.html
-- 자주 묻는 질문: https://daejinlogis.netlify.app/faq.html
-- 문의·오시는 길: https://daejinlogis.netlify.app/contact.html
+- 홈: https://jeonggeun0518.github.io/daejinlogis/
+- 회사 소개·연혁: https://jeonggeun0518.github.io/daejinlogis/about.html
+- 대표 인사: https://jeonggeun0518.github.io/daejinlogis/greeting.html
+- 서비스: https://jeonggeun0518.github.io/daejinlogis/services.html
+- 터미널 인력 아웃소싱: https://jeonggeun0518.github.io/daejinlogis/outsourcing.html
+- 물류 인재파견: https://jeonggeun0518.github.io/daejinlogis/dispatch.html
+- 운영 현황: https://jeonggeun0518.github.io/daejinlogis/terminals.html
+- 이용 안내: https://jeonggeun0518.github.io/daejinlogis/guide.html
+- 자주 묻는 질문: https://jeonggeun0518.github.io/daejinlogis/faq.html
+- 문의·오시는 길: https://jeonggeun0518.github.io/daejinlogis/contact.html

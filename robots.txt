@@ -25,4 +25,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://daejinlogis.netlify.app/sitemap.xml
+Sitemap: https://jeonggeun0518.github.io/daejinlogis/sitemap.xml

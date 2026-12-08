@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 홈페이지 공개 주소가 바뀌면 https://daejinlogis.netlify.app 부분을 모두 바꾸세요 -->
+<!-- 홈페이지 공개 주소가 바뀌면 https://jeonggeun0518.github.io/daejinlogis 부분을 모두 바꾸세요 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://daejinlogis.netlify.app/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority></url>
-  <url><loc>https://daejinlogis.netlify.app/about.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://daejinlogis.netlify.app/greeting.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-  <url><loc>https://daejinlogis.netlify.app/services.html</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
-  <url><loc>https://daejinlogis.netlify.app/outsourcing.html</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
-  <url><loc>https://daejinlogis.netlify.app/dispatch.html</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
-  <url><loc>https://daejinlogis.netlify.app/terminals.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://daejinlogis.netlify.app/guide.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://daejinlogis.netlify.app/faq.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://daejinlogis.netlify.app/contact.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
-  <url><loc>https://daejinlogis.netlify.app/privacy.html</loc><lastmod>2026-12-08</lastmod><priority>0.2</priority></url>
+  <url><loc>https://jeonggeun0518.github.io/daejinlogis/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority></url>
+  <url><loc>https://jeonggeun0518.github.io/daejinlogis/about.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://jeonggeun0518.github.io/daejinlogis/greeting.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://jeonggeun0518.github.io/daejinlogis/services.html</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+  <url><loc>https://jeonggeun0518.github.io/daejinlogis/outsourcing.html</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+  <url><loc>https://jeonggeun0518.github.io/daejinlogis/dispatch.html</loc><lastmod>2026-12-08</lastmod><priority>0.9</priority></url>
+  <url><loc>https://jeonggeun0518.github.io/daejinlogis/terminals.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://jeonggeun0518.github.io/daejinlogis/guide.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
+  <url><loc>https://jeonggeun0518.github.io/daejinlogis/faq.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://jeonggeun0518.github.io/daejinlogis/contact.html</loc><lastmod>2026-12-08</lastmod><priority>0.8</priority></url>
+  <url><loc>https://jeonggeun0518.github.io/daejinlogis/privacy.html</loc><lastmod>2026-12-08</lastmod><priority>0.2</priority></url>
 </urlset>
